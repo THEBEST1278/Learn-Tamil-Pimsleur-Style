@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 874 recorded so far.
+For a woman: these are the forms a woman says. 0 of 905 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1064,3 +1064,39 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `936e9866fc` | ஹலோ | halō | example for ஹ: hello, on the phone |  |
 | `8aa5912d47` | அக்கு | akku | name of ஃ (letter) |  |
 | `dbcfb0b7cf` | ஃபோன் | fōn | example for ஃ: a phone |  |
+
+## Short texts
+
+| File name | Tamil | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d1323579b8` | திறந்திருக்கு | tirandirukku | Signs in town: Open |  |
+| `7a7775d234` | இன்னைக்கு மூடியிருக்கு | innaikku mūDiyirukku | Signs in town: Closed today |  |
+| `2f96bf0be5` | வெளிய போற வழி | veLiya pōra vazhi | Signs in town: Exit |  |
+| `68330e420c` | பாத்ரூம் | bātrūm | Signs in town: Toilet |  |
+| `5f3e70af96` | மெடிக்கல் ஷாப் | meDikkal shāp | Signs in town: Pharmacy |  |
+| `6d2135e3ac` | வணக்கம்! என் பேரு பிரியா. | vaNakkam! en pēru priyā. | Priya introduces herself: Hello! My name is Priya. |  |
+| `cd5ad31279` | நான் சென்னைல இருக்கேன். | nān chennaila irukkēn. | Priya introduces herself: I live in Chennai. |  |
+| `820d207be5` | எனக்கு முப்பது வயசு, நான் டீச்சர். | enakku muppadu vayasu, nān Tīcchar. | Priya introduces herself: I'm thirty, and I'm a teacher. |  |
+| `3dcb2436cd` | எனக்கு கல்யாணம் ஆயிடுச்சு, ரெண்டு குழந்தைங்க இருக்காங்க. | enakku kalyāNam āyiDucchu, reNDu kuzhandainga irukkānga. | Priya introduces herself: I'm married and I have two children. |  |
+| `9286c30ca3` | மார்க்கெட்டுக்கு போ, ப்ளீஸ். | mārkeTTukku pō, pLīs. | A shopping list: Please go to the market. |  |
+| `c4128b8b43` | நமக்கு பிரெட், பால், முட்ட வேணும். | namakku pireT, pāl, muTTa vēNum. | A shopping list: We need bread, milk and eggs. |  |
+| `371c69031d` | ஒரு கிலோ தக்காளி வேணும். | oru kilō takkāLi vēNum. | A shopping list: And a kilo of tomatoes. |  |
+| `e595a44008` | மீன் வாங்காத, ரொம்ப விலை. | mīn vāngāda, romba vilai. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `6b46a6d48e` | நன்றி! சாயந்திரம் பாப்போம். | nandri! sāyandiram pāppōm. | A shopping list: Thank you! See you this evening. |  |
+| `b092b6a2be` | வணக்கம்! நான் இப்ப மதுரைல இருக்கேன். | vaNakkam! nān ippa maduraila irukkēn. | A message from Madurai: Hi! I'm in Madurai now. |  |
+| `4bc1bbe869` | இங்க இது தான் முதல் தடவ, ரொம்ப அழகா இருக்கு. | inga idu tān mudal taDava, romba azhagā irukku. | A message from Madurai: This is my first time here, and it's very beautiful. |  |
+| `577b051db4` | நேத்து நான் மியூசியத்துக்கு போனேன். | nēttu nān miyūsiyattukku pōnēn. | A message from Madurai: Yesterday I went to the museum. |  |
+| `47e5c82d9b` | சாப்பாடு ரொம்ப நல்லா இருக்கு, விலை கம்மி. | sāppāDu romba nallā irukku, vilai kammi. | A message from Madurai: The food is very good, and it's cheap. |  |
+| `39d3c68ccf` | நாளைக்கு மழ வரும், அதனால நான் ஹோட்டல்ல இருப்பேன். | nāLaikku mazha varum, adanāla nān hōTTalla iruppēn. | A message from Madurai: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `304354c617` | உன்ன மிஸ் பண்றேன்! | unna mis paNrēn! | A message from Madurai: I miss you! |  |
+| `54c8424f3c` | வணக்கம் கண்ணா! இன்னைக்கு எப்படி இருக்க? | vaNakkam kaNNā! innaikku eppaDi irukka? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `b32c56710c` | உனக்கு காய்ச்சல்னு அம்மா சொன்னாங்க. | unakku kāycchalnu ammā sonnānga. | A message from Grandma: Your mum says you have a fever. |  |
+| `8de94cc411` | டீ குடி, நல்லா தூங்கு. | Tī kuDi, nallā tūngu. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `cdef9e44dc` | நாளைக்கு வேலைக்கு போகாத. | nāLaikku vēlaikku pōgāda. | A message from Grandma: Don't go to work tomorrow. |  |
+| `a2d6f2b084` | சீக்கிரம் சரியாயிடும்! கடவுள் உன்ன ஆசீர்வதிக்கட்டும்! | sīkkiram sariyāyiDum! kaDavuL unna āsīrvadikkaTTum! | A message from Grandma: Get well soon. God bless you! |  |
+| `5f3977cd40` | ஒரு நாள் லட்சுமி மார்க்கெட்டுக்கு போனா. | oru nāL laTchumi mārkeTTukku pōnā. | The lost wallet: One day Lakshmi went to the market. |  |
+| `2d56dec212` | திடீர்னு அவ சொன்னா: "என் பர்ஸ் எங்க?" | tiDīrnu ava sonnā: "en pars enga?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `fa43e2d59c` | அவளுக்கு ரொம்ப கவலையா இருந்துச்சு. | avaLukku romba kavalaiyā irunducchu. | The lost wallet: She was very worried. |  |
+| `c4ccd706de` | ஒருத்தர் சொன்னாரு: "இது உங்க பர்ஸா?" | oruttar sonnāru: "idu unga parsā?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `2a5d05bac5` | "ஆமா! நன்றி!" லட்சுமி சொன்னா. | "āmā! nandri!" laTchumi sonnā. | The lost wallet: “Yes! Thank you!” said Lakshmi. |  |
+| `f3bfd61f7d` | கடைசியா அவ சந்தோஷமா இருந்தா. "கடவுளுக்கு நன்றி!" | kaDaisiyā ava sandōshamā irundā. "kaDavuLukku nandri!" | The lost wallet: In the end she was happy. “Thank God!” |  |

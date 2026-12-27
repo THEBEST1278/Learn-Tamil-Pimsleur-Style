@@ -849,3 +849,32 @@ return {
   "ஹோட்டல்ல": L("in a hotel", ["hotel"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "திறந்திருக்கு": { en: "it's open", match: ["open"] },
+  "இன்னைக்கு": { en: "today", match: ["today"] },
+  "கஃபேக்கு": { en: "to the café", match: ["the café"] },
+  "போ": { en: "go!", match: ["go"] },
+  "ப்ளீஸ்": { en: "please", match: ["please"] },
+  "நமக்கு": { en: "to us (we need)", match: [] },
+  "பிரெட்": { en: "bread", match: ["bread"] },
+  "வாங்காத": { en: "don't buy", match: ["don't buy"] },
+  "இப்ப": { en: "now", match: ["now"] },
+  "மியூசியத்துக்கு": { en: "to the museum", match: ["the museum"] },
+  "கண்ணா": { en: "dear, darling", match: ["dear"] },
+  "காய்ச்சல்னு": { en: "that (you have) a fever", match: ["fever"] },
+  "சொன்னாங்க": { en: "(she, he) said (with respect)", match: [] },
+  "குடி": { en: "drink!", match: ["drink"] },
+  "தூங்கு": { en: "sleep!", match: ["sleep"] },
+  "வேலைக்கு": { en: "to work", match: ["work"] },
+  "போகாத": { en: "don't go", match: ["don't go"] },
+  "சரியாயிடும்": { en: "it will get better", match: ["get"] },
+  "லட்சுமி": { en: "Lakshmi (a name)", match: ["lakshmi"] },
+  "போனா": { en: "(she) went", match: ["went"] },
+  "சொன்னா": { en: "(she) said", match: ["said"] },
+  "அவளுக்கு": { en: "to her", match: [] },
+  "ஒருத்தர்": { en: "someone, a man", match: ["a man"] },
+  "சொன்னாரு": { en: "(he) said (with respect)", match: ["said"] },
+  "பர்ஸா": { en: "a purse? (a wallet?)", match: [] },
+});

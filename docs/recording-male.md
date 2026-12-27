@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 874 recorded so far.
+For a man: these are the forms a man says. 0 of 890 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1064,3 +1064,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `936e9866fc` | ஹலோ | halō | example for ஹ: hello, on the phone |  |
 | `8aa5912d47` | அக்கு | akku | name of ஃ (letter) |  |
 | `dbcfb0b7cf` | ஃபோன் | fōn | example for ஃ: a phone |  |
+
+## Short texts
+
+| File name | Tamil | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d1323579b8` | திறந்திருக்கு | tirandirukku | Signs in town: Open |  |
+| `7a7775d234` | இன்னைக்கு மூடியிருக்கு | innaikku mūDiyirukku | Signs in town: Closed today |  |
+| `2f96bf0be5` | வெளிய போற வழி | veLiya pōra vazhi | Signs in town: Exit |  |
+| `68330e420c` | பாத்ரூம் | bātrūm | Signs in town: Toilet |  |
+| `5f3e70af96` | மெடிக்கல் ஷாப் | meDikkal shāp | Signs in town: Pharmacy |  |
+| `febf7a46cf` | வணக்கம்! சாரி, லேட் ஆயிடுச்சு. | vaNakkam! sāri, lēT āyiDucchu. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `585acf6e5d` | ரொம்ப மழ பெய்யுது. | romba mazha peyyudu. | A friend who's late: It's raining a lot. |  |
+| `3f2c1cd047` | நான் பஸ்ல இருக்கேன். | nān basla irukkēn. | A friend who's late: I'm on the bus. |  |
+| `3352e086ea` | பத்து நிமிஷத்துல கஃபேக்கு வரேன். | pattu nimishattula kafēkku varēn. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `1c7849d630` | எனக்கு ரொம்ப பசிக்குது! அப்புறம் பாப்போம்! | enakku romba pasikkudu! appuram pāppōm! | A friend who's late: I'm very hungry! See you soon! |  |
+| `5f3977cd40` | ஒரு நாள் லட்சுமி மார்க்கெட்டுக்கு போனா. | oru nāL laTchumi mārkeTTukku pōnā. | The lost wallet: One day Lakshmi went to the market. |  |
+| `2d56dec212` | திடீர்னு அவ சொன்னா: "என் பர்ஸ் எங்க?" | tiDīrnu ava sonnā: "en pars enga?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `fa43e2d59c` | அவளுக்கு ரொம்ப கவலையா இருந்துச்சு. | avaLukku romba kavalaiyā irunducchu. | The lost wallet: She was very worried. |  |
+| `c4ccd706de` | ஒருத்தர் சொன்னாரு: "இது உங்க பர்ஸா?" | oruttar sonnāru: "idu unga parsā?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `2a5d05bac5` | "ஆமா! நன்றி!" லட்சுமி சொன்னா. | "āmā! nandri!" laTchumi sonnā. | The lost wallet: “Yes! Thank you!” said Lakshmi. |  |
+| `f3bfd61f7d` | கடைசியா அவ சந்தோஷமா இருந்தா. "கடவுளுக்கு நன்றி!" | kaDaisiyā ava sandōshamā irundā. "kaDavuLukku nandri!" | The lost wallet: In the end she was happy. “Thank God!” |  |
